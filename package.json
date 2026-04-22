@@ -1,0 +1,21 @@
+{
+  "name": "financial-report-analyst",
+  "version": "1.0.0",
+  "private": true,
+  "description": "企业财报分析网站产品版，基于 React 与 ECharts。",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "echarts": "^6.0.0",
+    "pdf-parse": "^1.1.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "vite": "^8.0.9"
+  }
+}
